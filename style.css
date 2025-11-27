@@ -1,0 +1,5 @@
+body { margin:0; overflow:hidden; font-family:sans-serif; background:black; color:white; }
+#game { display:block; margin:0 auto; background:#87ceeb; }
+#menu, #hud { position:absolute; top:10px; left:10px; z-index:10; }
+#menu { display:flex; flex-direction:column; gap:10px; background:rgba(0,0,0,0.7); padding:10px; border-radius:5px; }
+#hud { display:none; }
